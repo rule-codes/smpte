@@ -1,4 +1,4 @@
-# smpte
+# smpte-publications
 
 Use this package when you write a package for an SMPTE standard and need the shared SMPTE namespace to put it in.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/smpte", branch: "main")`
-- `.product(name: "SMPTE", package: "smpte")`
+- `.package(url: "https://github.com/rule-codes/smpte-publications", branch: "main")`
+- `.product(name: "SMPTE", package: "smpte-publications")`
 
 ## Products
 
